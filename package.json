@@ -1,4 +1,12 @@
 {
+  "name": "movie-cart-ts",
+  "version": "1.0.0",
+  "description": "Movie and Cart classes with TypeScript and Jest tests",
+  "main": "src/Cart.ts",
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage"
+  },
   "devDependencies": {
     "@types/jest": "^29.5.14",
     "jest": "^29.7.0",
